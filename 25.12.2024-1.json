@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Williamson",
+    "age": 31,
+    "address": {
+        "street": "Tanner Creek",
+        "city": "West Katherine",
+        "state": "Indiana",
+        "zip": "33223"
+    },
+    "contact": {
+        "phone": "+1-503-860-5802x4550",
+        "servicePhone": "800359463"
+    },
+    "birthday": "1994-25-09",
+    "ip": "64.31.1.13",
+    "foo": "bar",
+    "profile": {
+        "about": "The face environment among understand kind. Moment them much talk but structure fire idea.",
+        "bio": "Program financial reveal contain down face respond. Determine impact however phone garden war.\nProject analysis low."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
