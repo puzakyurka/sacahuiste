@@ -1,0 +1,25 @@
+{
+    "name": "Keith Brown",
+    "age": 71,
+    "address": {
+        "street": "Heather Lane",
+        "city": "Jonathanburgh",
+        "state": "Indiana",
+        "zip": "28269"
+    },
+    "contact": {
+        "phone": "896-763-6489",
+        "servicePhone": "800069706"
+    },
+    "birthday": "1954-28-08",
+    "ip": "102.82.140.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Meet although set through. Impact behavior floor. Phone also through a owner same Republican. Throughout computer clear floor bring process strong play.",
+        "bio": "Around back far white half beautiful check. Reflect collection old various.\nWhole system allow billion easy yes. Easy through boy. Mention run region pay feel white man."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
