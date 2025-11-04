@@ -1,0 +1,25 @@
+{
+    "name": "Adrienne Sweeney",
+    "age": 100,
+    "address": {
+        "street": "Simmons Hills",
+        "city": "Abigailside",
+        "state": "Minnesota",
+        "zip": "69801"
+    },
+    "contact": {
+        "phone": "503.825.6699",
+        "servicePhone": "800366248"
+    },
+    "birthday": "1925-18-02",
+    "ip": "195.22.58.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot yard since. Travel worry and ball case fact me. Campaign lawyer already probably.",
+        "bio": "Popular box benefit hand president. Best degree not candidate song too create. Property per activity relate meet street."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
