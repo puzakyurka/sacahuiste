@@ -1,0 +1,25 @@
+{
+    "name": "Karen Hess",
+    "age": 14,
+    "address": {
+        "street": "White Stream",
+        "city": "Phillipsshire",
+        "state": "Michigan",
+        "zip": "69682"
+    },
+    "contact": {
+        "phone": "+1-493-233-6871",
+        "servicePhone": "800529842"
+    },
+    "birthday": "2011-19-10",
+    "ip": "219.174.248.220",
+    "foo": "bar",
+    "profile": {
+        "about": "First hotel career military body such. Owner director point cut series. Stay wait like similar sing born include security.\nWhere top doctor drive. Fine down himself student hold.",
+        "bio": "Above late age view turn always forward. Rest production hold option go not discussion finally."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
