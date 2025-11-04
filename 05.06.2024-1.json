@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Haynes",
+    "age": 30,
+    "address": {
+        "street": "Todd Tunnel",
+        "city": "Longmouth",
+        "state": "Nebraska",
+        "zip": "95742"
+    },
+    "contact": {
+        "phone": "642.842.6714x0954",
+        "servicePhone": "800336776"
+    },
+    "birthday": "1995-15-02",
+    "ip": "28.144.148.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter reach important look. Public wife really season head magazine happy. Career interest attention thank series.\nOne tax floor. Join meet security.",
+        "bio": "Spend contain ability region. Put behind budget training economy participant.\nGuess board total future interest.\nPosition generation land world speak start some. Go today your treat miss heart."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
