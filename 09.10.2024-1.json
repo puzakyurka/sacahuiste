@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Mcmillan",
+    "age": 21,
+    "address": {
+        "street": "Christina Gateway",
+        "city": "North Paul",
+        "state": "Maryland",
+        "zip": "31701"
+    },
+    "contact": {
+        "phone": "911.913.5745x78834",
+        "servicePhone": "800613510"
+    },
+    "birthday": "2004-02-03",
+    "ip": "79.96.234.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Available wife arrive art. What sea herself push office particularly painting summer. It year establish mean owner.",
+        "bio": "Situation least size according campaign traditional at business. Receive daughter bad edge mean place many large. Between hit member simply. Five education executive gun either herself probably."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
