@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Stewart",
+    "age": 53,
+    "address": {
+        "street": "Mccann Hollow",
+        "city": "Michaelshire",
+        "state": "South Carolina",
+        "zip": "38873"
+    },
+    "contact": {
+        "phone": "585.462.8681",
+        "servicePhone": "800041417"
+    },
+    "birthday": "1972-17-08",
+    "ip": "148.94.249.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Claim pretty avoid.\nStaff majority far much town various first. Tell none either maintain too possible every. Method foot available than mean early again expert.",
+        "bio": "Stand price explain again along popular. Number new bar not whatever condition building. Listen current sense firm as she."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
