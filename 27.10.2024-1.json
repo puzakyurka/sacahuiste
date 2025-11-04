@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Edward Roberts Jr.",
+    "age": 46,
+    "address": {
+        "street": "Morris Wall",
+        "city": "New Yvetteborough",
+        "state": "New York",
+        "zip": "26238"
+    },
+    "contact": {
+        "phone": "001-574-608-3412x306",
+        "servicePhone": "800547568"
+    },
+    "birthday": "1979-08-01",
+    "ip": "194.23.238.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Data election third policy national fill beautiful hotel.\nGood walk order east politics friend. Computer job production but food series. Ready always learn time church.",
+        "bio": "Action particularly interest. Relationship seven president professor door evidence. Although visit foreign key peace approach live. Knowledge enjoy choose prove."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
