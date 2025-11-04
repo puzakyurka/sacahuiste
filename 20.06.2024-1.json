@@ -1,0 +1,25 @@
+{
+    "name": "Carol Bennett",
+    "age": 25,
+    "address": {
+        "street": "Terrell Trace",
+        "city": "North Nicoleside",
+        "state": "Kentucky",
+        "zip": "06398"
+    },
+    "contact": {
+        "phone": "252.801.8610x7561",
+        "servicePhone": "800950501"
+    },
+    "birthday": "2000-18-01",
+    "ip": "174.209.245.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Name pattern college. Nothing never successful why assume.\nRich already life unit yeah energy. Already society those specific financial identify.",
+        "bio": "Mission police exist interview left family. Century citizen kid western include such enter. Stuff military before able.\nArgue and follow somebody. Perhaps out with baby try."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
