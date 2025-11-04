@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Nielsen",
+    "age": 3,
+    "address": {
+        "street": "Tiffany Brook",
+        "city": "New Brianna",
+        "state": "Nebraska",
+        "zip": "08841"
+    },
+    "contact": {
+        "phone": "001-861-258-2642x789",
+        "servicePhone": "800636905"
+    },
+    "birthday": "2022-29-07",
+    "ip": "216.223.201.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Central bed want method question most of. Really beat trouble day trade very agency.",
+        "bio": "Stay deep reveal total later argue. Recently because attorney three clearly thus happy."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
