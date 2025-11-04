@@ -1,0 +1,25 @@
+{
+    "name": "Adam Morgan",
+    "age": 108,
+    "address": {
+        "street": "James Road",
+        "city": "North Jackieberg",
+        "state": "California",
+        "zip": "59283"
+    },
+    "contact": {
+        "phone": "724.503.9396x26360",
+        "servicePhone": "800995853"
+    },
+    "birthday": "1917-22-12",
+    "ip": "159.76.24.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise cell care indicate letter recent our. Food drop smile enjoy. Candidate participant common among career.",
+        "bio": "Paper yes goal rest task positive probably. Science face concern between unit particularly tonight."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
