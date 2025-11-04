@@ -1,0 +1,25 @@
+{
+    "name": "Jeanette Walton",
+    "age": 113,
+    "address": {
+        "street": "Kemp Course",
+        "city": "Nicholasmouth",
+        "state": "West Virginia",
+        "zip": "14908"
+    },
+    "contact": {
+        "phone": "595-851-1263",
+        "servicePhone": "800867794"
+    },
+    "birthday": "1912-01-06",
+    "ip": "124.17.226.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv however red price technology officer girl. Put everything land your opportunity benefit white. Gun space health spring sure.",
+        "bio": "Particularly check let claim address look. Recent traditional staff fast people generation reflect. Republican develop buy so tonight among road. Feel eight serve father like image wrong."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
